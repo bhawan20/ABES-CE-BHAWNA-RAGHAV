@@ -1,9 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 10px;
+        }
+        th {
+            text-align: left;
+        }
+    </style>
 </head>
 <body>
     <form>
@@ -16,40 +25,48 @@
                 </tr>
             </table>
         </div>
-        <br><br>
-
-        <div align-items: center; style="background-color: blueviolet; border: 2px solid black; height: 500px; width: 500px;">
-            
-            <center>
-                <h1>*WELCOME TO BUS SYSTEM*</h1>
-            </center>
-            <br><br>
-            <h3>USER Detail</h3>
-            <br><br>
-            <label>User Name</label>
-            <input type="Text">
-            <br><br>
-            <label>User Password</label>
-            <input type="Password">
+        <br>
+        <center>
+            <div style="background-color: aquamarine; border: 2px solid black; height: 600px; width: 500px; text-align: left;">
+                <h1 align="center">*WELCOME TO BUS SYSTEM*</h1>
+                <br>
+                <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <h3>USER Detail :</h3>
+                    <img src="bus.jpg" alt="Bus Image" height="100px" width="200px" style="margin-left: 10px;">
+                </div>
+                <label>User Name</label>
+                <input type="Text">
                 <br><br>
-                <label>USER Gender</label>
+                <label>User Password</label>
+                <input type="Password">
                 <br><br>
+                <label>
+                    <h3>User Gender :</h3>
+                </label>
                 <label>Male</label>
                 <input type="radio" id="vjk" name="html" value="vjk1"><br>
                 <label>Female</label>
                 <input type="radio" id="vjk" name="html" value="vjk1"><br>
-                <label>Other</label><br>
-                <br><br>
-
+                <label>Other</label>
+                <input type="radio" id="vjk" name="html" value="vjk1"><br>
+                <br>
+                <label>User Age</label>
+                <input type="number">
+                <br>
                 <label>User city</label>
                 <select>
                     <option>GZB</option>
                     <option>Delhi</option>
                     <option>Mumbai</option>
                 </select>
-                <br><br>
-                <button>Sumbit</button>
+                <br>
+                <br>
+                <button>
+                    <a href="new page.html" target="blank">Book Select</a>
+                </button>
+                <h4>on click new page create</h4>
             </div>
+        </center>
         </form>
     </body>
     </html>
