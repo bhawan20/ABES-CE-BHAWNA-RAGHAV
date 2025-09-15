@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tables with Even & Odd</title>
+</head>
+<body>
+
+<script>
+  // Table of 2
+  document.write("Table of 2<br>");
+  for (let i = 1; i <= 10; i++) {
+    let result = 2 * i;
+    document.write(result + "<br>");
+  }
+
+  document.write("<br>");
+
+  // Table of 3
+  document.write("Table of 3<br>");
+  for (let i = 1; i <= 10; i++) {
+    let result = 3 * i;
+    document.write(result + "<br>");
+  }
+
+  document.write("<br>Even and Odd<br>");
+
+  // Show Even and Odd from 1 to 20
+  let evenCount = 0;
+  let oddCount = 0;
+
+  for (let i = 1; i <= 20; i++) {
+    if (i % 2 === 0) {
+      document.write(i + " = Even<br>");
+      evenCount++;
+    } else {
+      document.write(i + " = Odd<br>");
+      oddCount++;
+    }
+  }
+
+  // Print totals
+  document.write("<br>Total Even Numbers = " + evenCount + "<br>");
+  document.write("Total Odd Numbers = " + oddCount + "<br>");
+</script>
+
+</body>
+</html>

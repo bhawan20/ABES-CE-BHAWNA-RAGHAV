@@ -1,0 +1,89 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f3f6;
+}
+
+/* Header Styling */
+.top-header {
+  background-color: #2874f0;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo .flipkart {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo .explore {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.logo .plus {
+  color: #ffe500;
+  font-weight: bold;
+}
+
+.search-bar input {
+  padding: 10px 15px;
+  width: 400px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+  align-items: center;
+}
+
+.header-icons > div {
+  cursor: pointer;
+}
+
+/* Category Section */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: white;
+  padding: 20px 0;
+}
+
+.category-item {
+  width: 140px;
+  margin: 15px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.category-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.category-item p {
+  font-size: 14px;
+}
+
+/* Hover Effect */
+.category-item:hover img {
+  transform: scale(1.1);
+}
