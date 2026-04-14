@@ -1,0 +1,17 @@
+[
+     {
+            "name": "Bhawna Raghav",
+            "age": 22,
+            "city": "Delhi"
+     },
+     {
+            "name": "Amit Kumar",
+            "age": 25,
+            "city": "Mumbai"
+     },
+     {
+            "name": "Sneha Sharma",
+            "age": 28,
+            "city": "Bangalore"
+     }
+]

@@ -1,0 +1,76 @@
+/* Container styling */
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Form container */
+form {
+  background-color: #fff;
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Title */
+h2 {
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+/* Input fields */
+input[type="email"],
+input[type="password"] {
+  padding: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #5563DE;
+  outline: none;
+  box-shadow: 0 0 5px rgba(85, 99, 222, 0.5);
+}
+
+/* Submit button */
+button {
+  background-color: #5563DE;
+  color: #fff;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #4451b7;
+  transform: translateY(-2px);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  form {
+    padding: 1.5rem 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}

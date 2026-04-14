@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 8</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+      }
+      input,
+      button {
+        padding: 8px;
+        margin-right: 8px;
+      }
+      li {
+        margin: 6px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Assignment 8 - Task List</h2>
+    <input id="taskInput" type="text" placeholder="Enter a task" />
+    <button id="addBtn">Add Task</button>
+    <ul id="taskList"></ul>
+
+    <script>
+      const taskInput = document.getElementById("taskInput");
+      const addBtn = document.getElementById("addBtn");
+      const taskList = document.getElementById("taskList");
+
+      addBtn.addEventListener("click", () => {
+        const taskText = taskInput.value.trim();
+        if (!taskText) {
+          alert("Please enter a task.");
+          return;
+        }
+
+        const item = document.createElement("li");
+        item.textContent = taskText;
+        taskList.appendChild(item);
+        taskInput.value = "";
+      });
+    </script>
+  </body>
+</html>
